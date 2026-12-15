@@ -1,0 +1,23 @@
+CODEALPHA TASK 2 — UNEMPLOYMENT ANALYSIS
+================================================
+Clean observations: 740
+Regions represented: 28
+Date range: 31 May 2019 to 30 Jun 2020
+
+Pre-COVID average (before Mar 2020): 9.51%
+COVID-period average (Mar 2020 onward): 17.77%
+Difference: +8.26 percentage points
+Highest monthly average: 24.88% (May 2020)
+
+Average unemployment by area:
+  Rural: 10.32%
+  Urban: 13.17%
+
+Interpretation:
+- Compare the monthly trend around March 2020 to inspect the COVID-19 period.
+- Compare rural and urban averages to identify differences by area.
+- Region averages show where unemployment was relatively higher in this dataset.
+- These are descriptive averages of the supplied observations, not causal estimates.
+
+Data note: blank rows and rows with missing essential fields were removed.
+COVID period is defined in this project as March 2020 onward.
